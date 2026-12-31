@@ -8,7 +8,7 @@ import {
   type FontWidth,
   widthFontFamily,
 } from '../../data/features'
-import type { PlaygroundTextPresetId } from '../../data/samples'
+import type { PlaygroundTextPresetId } from '../../data/playground'
 import { useI18n } from '../../i18n'
 import type { NerdFontVariant } from '../../lib/release-matrix'
 import {
@@ -124,6 +124,7 @@ export function PlaygroundEditorCard(props: PlaygroundEditorCardProps): JSX.Elem
             setLineHeight={props.setLineHeight}
             width={props.width}
             setWidth={props.setWidth}
+            cjk={props.cjk}
             italic={props.italic}
             setItalic={props.setItalic}
           />
