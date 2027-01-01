@@ -15,7 +15,13 @@
   "github_mirror": "github.com",
   "infinite_arrow": true,
   "remove_tag_liga": false,
-  "custom_tag": [],
+  "custom_tag": [
+    { "source": "[OK]", "target": "(OK)"},
+    { "source": "[ERR]", "target": "(ERR)"},
+    { "source": "[SKIP]", "target": "(SKIP)"},
+    { "source": "[FAIL]", "target": "(FAIL)"},
+    { "source": "[FAILURE]", "target": "(FAILURE)"}
+  ],
   "weight_mapping": {
     "thin": 100,
     "extralight": 200,
